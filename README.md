@@ -47,7 +47,9 @@ https://logic-lens-path.base44.app
 
 ---
 ## Project Goal
+
 To make programming practice more engaging, structured, and measurable by combining coding exercises, quizzes, and weekly learning insights.
+
 ---
 
 ## Project Structure
