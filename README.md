@@ -15,7 +15,6 @@ Built with **React 18**, **TypeScript**, **Vite**, **Tailwind CSS**, **Lucide Ic
 - **My Logic Space (`/dashboard`)**: KPI cards (Code Analyses, Concepts Mastered, Needs Improvement, Learning Streak), Quick Access grid, Weekly Logic Challenge & Academy progress cards, SVG Logic Score radial gauge, 10-concept Skill Map, recent investigations, and recommendations.
 - **Investigate My Code (`/investigate`)**:
   - Editable dark code window with line numbers for **Python**, **C**, and **Java**.
-  - 7 clickable broken sample programs.
   - Real step interpreter for supported Python `while` loops + static misconception detector for off-by-one boundaries, uninitialized accumulators, multiplicative identity errors, missing returns, `=` vs `==`, and boundary checks.
   - Full 5-stage report (Code scanning → Execution investigation → Misconception detection → AI explanation → Personalised correction) with trace table and patched code.
 - **Learning Academy (`/academy` & `/academy/:chapterId`)**: 6 structured modules containing **31 chapters**, each with key takeaways, **Python / C / Java** worked examples, interactive *Try it yourself* exercise, chapter quiz, and completion gating.
@@ -43,22 +42,12 @@ npm run preview
 
 
 ```
-##Live Demo Link
+## Live Demo Link
 https://logic-lens-path.base44.app
 
 ---
-
-## Uploading to GitHub
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: LogicLens"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<your-repo>.git
-git push -u origin main
-```
-
+## Project Goal
+To make programming practice more engaging, structured, and measurable by combining coding exercises, quizzes, and weekly learning insights.
 ---
 
 ## Project Structure
